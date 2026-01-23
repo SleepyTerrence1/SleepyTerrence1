@@ -7,11 +7,11 @@ Im Terrence! Im currently just a student thats learning how to code in the US!
 - 🌱 I’m currently learning random coding languages.. I think I need to settle on one haha, and im learning music!
 
 Tools I use:
- - Copilot and ChatGPT, AI is widespread, helps you learn and speed up mondane tasks!
+ - Copilot and ChatGPT
  - VSCode
  - Github
  - Books like Pro Git
- - Ubuntu Linux, the WSL version
+ - Ubuntu Linux(It's amazing)
   
 How to reach me:
  - My email: liuterrence4@gmail.com... I don't really check my emails all that often but I have it
